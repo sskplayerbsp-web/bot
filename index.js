@@ -21,7 +21,7 @@ const SERVERS = [
   { host: 'sleepyempire.levyathan.ch', port: 25565, username: 'Liam_Miller', version: '1.21.1' },
   
   // Server 2 (Sleeping server - takes longer to boot)
-  { host: 'my-mc.link:43273',          port: 25565, username: 'Noah_Davis',  version: '1.21.4' }
+  { host: 'gem.fgh.wtf',          port: 25565, username: 'Noah_Davis',  version: '1.21.4' }
 ];
 // ==========================================
 
